@@ -1,0 +1,21 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+
+# Model files (large binaries)
+*.gguf
+*.bin
+
+# NuGet
+packages/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
